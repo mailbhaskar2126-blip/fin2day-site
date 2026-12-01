@@ -1,68 +1,63 @@
 [
  [
   "Closing data as of",
-  "30 Nov 2026",
+  "1 Dec 2026",
   ""
  ],
  [
   "Nifty 50",
-  "26,150.55 ▲ 2.12%",
-  "up"
+  "25,893.25 ▼ 0.98%",
+  "dn"
  ],
  [
   "Sensex",
-  "85,021.02 ▲ 1,681.77 pts",
-  "up"
+  "84,483.08 ▼ 537.94 pts",
+  "dn"
  ],
  [
   "Brent crude",
-  "$91.88 / bbl (Feb fut.)",
-  ""
+  "$91.64 / bbl ▲ 1.33%",
+  "up"
  ],
  [
   "Rupee",
-  "₹92.35 / $ ▲ 65 paise",
-  "up"
+  "₹92.40 / $ unchanged",
+  ""
  ],
  [
   "Nifty Bank",
-  "64,787.15 ▲ 2.77%",
-  "up"
- ],
- [
-  "Nifty Realty",
-  "▲ 2.73%",
-  "up"
- ],
- [
-  "Nifty Media",
-  "▼ 0.61%",
+  "64,168.05 ▼ 0.96%",
   "dn"
+ ],
+ [
+  "Nifty Auto",
+  "▼ 1.96%",
+  "dn"
+ ],
+ [
+  "Nifty Consumer Durables",
+  "▲ 1.1%",
+  "up"
  ],
  [
   "Nifty Midcap 100",
-  "62,976.70 ▲ 1.83%",
-  "up"
- ],
- [
-  "Nifty Smallcap 100",
-  "19,660.55 ▲ 0.92%",
-  "up"
- ],
- [
-  "India VIX",
-  "16.16 ▼ 2.39%",
+  "62,725.50 ▼ 0.40%",
   "dn"
  ],
  [
-  "FII net buying (27 Nov)",
-  "₹1,634.33 cr",
+  "Nifty Smallcap 100",
+  "19,816.05 ▲ 0.79%",
+  "up"
+ ],
+ [
+  "FII net buying (30 Nov)",
+  "₹6,305.37 cr",
   "up"
  ],
  [
   "Dollar index",
-  "104.20 ▲ 0.22%",
-  "up"
+  "104.12 ▼ 0.21%",
+  "dn"
  ],
  [
   "GDP growth (Jul–Sep)",
